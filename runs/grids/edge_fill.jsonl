@@ -1,0 +1,4 @@
+{"tag": "b_d32_L1_U4096_lr0.006_edge", "args": {"d": 32, "layers": 1, "heads": 2, "seq": 64, "batch": 8, "steps": 128, "lr": 0.006, "unique_tokens": 4096, "eval_tokens": 16384}}
+{"tag": "b_d32_L2_U4096_lr0.006_edge", "args": {"d": 32, "layers": 2, "heads": 2, "seq": 64, "batch": 8, "steps": 128, "lr": 0.006, "unique_tokens": 4096, "eval_tokens": 16384}}
+{"tag": "b_d32_L4_U4096_lr0.006_edge", "args": {"d": 32, "layers": 4, "heads": 2, "seq": 64, "batch": 8, "steps": 128, "lr": 0.006, "unique_tokens": 4096, "eval_tokens": 16384}}
+{"tag": "b_d32_L1_U16384_lr0.0025_edge", "args": {"d": 32, "layers": 1, "heads": 2, "seq": 64, "batch": 8, "steps": 128, "lr": 0.0025, "unique_tokens": 16384, "eval_tokens": 16384}}
